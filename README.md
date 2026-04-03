@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Clubhouse%20Multi-Bot%20Dashboard&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+</p>
 # 🎧 Clubhouse Multi-Bot Dashboard  
 ### ⚡ Advanced Multi-Session Automation & Real-Time CLI Control
 
